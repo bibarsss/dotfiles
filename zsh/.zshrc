@@ -146,6 +146,7 @@ function y() {
 # alias y="yazi"
 alias v="nvim"
 alias vm="cd /home/centras-ihub/VirtualMachines/Windows11 && quickemu --vm windows-11.conf --display spice"
+alias vpn="./vpn_watchdog.sh"
 
 
 # To customize prompt, run `p10k configure` or edit ~/.p10k.zsh.
